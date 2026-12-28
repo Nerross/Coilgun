@@ -1,0 +1,80 @@
+const int IR = 2;
+
+const int firing1 = 3;
+const int firing2 = 4;
+const int firing3 = 5;
+
+const int charging = 7;
+
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(IR, INPUT);
+  pinMode(charging, OUTPUT);
+  pinMode(firing1, OUTPUT);
+  pinMode(firing2, OUTPUT);
+  pinMode(firing3, OUTPUT);
+
+  digitalWrite(charging, LOW);
+  digitalWrite(firing1, LOW);
+  digitalWrite(firing2, LOW);
+  digitalWrite(firing3, LOW);
+
+  Serial.begin(9600);
+  Serial.println("T for charging, R for stop, 1 for firing1, 2 for firing2 (...), H for all stages fire simultaneously, J for not, W for firing command. ");
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+  
+  if (Serial.available() > 0) {
+    char command = Serial.read();
+    if (command == 'T') {
+      digitalWrite(firing1, LOW);
+      digitalWrite(firing2, LOW);
+      digitalWrite(charging, HIGH);
+      Serial.println("T");
+    }
+    if (command == 'R') {
+      digitalWrite(charging, LOW);
+      Serial.println("R");
+    }
+    if (command == '1') {
+      digitalWrite(firing1, HIGH);
+      Serial.println("1");
+    }
+    if (command == '2') {
+      digitalWrite(firing2, HIGH);
+      Serial.println("2");
+    }
+    if (command == '3') {
+      digitalWrite(firing3, HIGH);
+      Serial.println("3");
+    }
+    if (command == 'H') {
+      digitalWrite(firing1, HIGH);
+      digitalWrite(firing2, HIGH);
+      Serial.println("H");
+    }
+    if (command == '0') {
+      digitalWrite(firing1, LOW);
+      digitalWrite(firing2, LOW);
+      Serial.println("0");
+
+    }
+    if (command == 'W') {
+      digitalWrite(charging, LOW);
+      Serial.println("W");
+      delay(1000);
+      unsigned long timeoffire = micros();
+      digitalWrite(firing1, HIGH);
+      //delay(4);
+      //digitalWrite(firing2, HIGH);
+      
+      while (digitalRead(IR) == HIGH) {}
+      unsigned long timetodetect = micros() - timeoffire;
+      Serial.println(timetodetect);
+      digitalWrite(firing1, LOW);
+      digitalWrite(firing2, LOW);
+    }
+  }
+}
