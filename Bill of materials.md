@@ -7,6 +7,8 @@ General components:
 ~20-80$
 - Voltage booster (just a generic voltage booster that puts the voltage to around 300 volts)
 ~15$
+- Polycarbonate 'barrel'. (I thought 50cm was a sensible length for this project, but if you plan on making more/less stages, change it how you will. Give about 5cm per stage I'd say).
+~10$ 
 
 1 per stage:
 - A coil (I recommend buying a big coil of 22AWG enameled copper wire and then making the coils yourself. I believe that comes out to be cheaper. The coils are about 300-350 turns with starting diameter about 12mm)
