@@ -10,7 +10,9 @@ General components:
 - Polycarbonate tube 'barrel'. 9mm inner diameter and 11mm outer diameter. (I thought 50cm was a sensible length for this project, but if you plan on making more/less stages, change it how you will. Give about 5cm per stage I'd say).
 ~10$
 - 8mm iron bar. I had a saw at home so I was able to cut it down for a suitable projectile length of about 3cm, but if you do not own a saw, then that's kind of a skill issue I guess. (just kidding either get a cheap hacksaw like I did, surely you can find one for under 10 bucks, or find someplace you can order small pieces of iron like that).
-- I use 2S LIPOs for powering the gate drivers, as the IGBTs like having around 15V on their gates. I used these because they were lying around, but any battery works. I dunno if the bench supply would work though, as you need power to rise and fall pretty quickly, but maybe it could also work, I just don't know. 
+- I use 2S LIPOs for powering the gate drivers, as the IGBTs like having around 15V on their gates. I used these because they were lying around, but any battery works. I dunno if the bench supply would work though, as you need power to rise and fall pretty quickly, but maybe it could also work, I just don't know. \
+- A bunch of dupont wires, and maybe a breadboard or a PCB for the gate drivers.
+- An IR sensor if you'd like to experiment yourself with determining the optimal activation timings of each stage. I have not done this past the second stage yet, and also I am sure it will differ due to many things in that it is possible your optimal activation times will not be the same as mine. 
 
 1 per stage:
 - A coil (I recommend buying a big coil of 22AWG enameled copper wire and then making the coils yourself. I believe that comes out to be cheaper. The coils are about 300-350 turns with starting diameter about 12mm)
@@ -23,7 +25,7 @@ General components:
 ~15$ for 5-10
 - A small diode so that the stage never gives current back to the main power line and only takes from it. I was using also the RHR30120, and then I realized that was a bit of a waste so I am waiting for the 1N4007 to arrive. They are rated for 1000 volts, and 1 amp way enough for that purpose. Also in the stage file, it is designed to have the RHR30120 to be the one doing that job, so yeah. 
 ~2-5$ for 20-100
-- And a gate driver, 
+- And a gate driver, specifically the TC4420CPA, although I am sure many others are suited for this purpose. If you are to get different parts, make sure this matches the voltage for your IGBT.
 
 
 And that's it!
