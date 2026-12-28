@@ -1,0 +1,7 @@
+My project is a 10 stage coilgun or electromagnetic accelerator. 
+It is arduino-controlled, and it works as following: power from a bench supply (batteries if you'd like) is fed to a voltage booster which bring it up to about 300 volts.
+That voltage is then fed to all the stages' capacitor. There is a main positive and negative line on either side of the row of stages, and a diode stops the energy from one capacitor going back into the main line and through another stage. 
+Then, between each capacitor's legs, there are these three things: a coil of about 300 turns of 22AWG enameled copper wire, a flyback diode in parallel to the coil, and an IGBT. 
+The coil is connected to the - of the diode making sure the voltage only goes from the main line to stages, and not the opposite, and the + of the IGBT. Same for the flyback diode, wired in reverse. 
+Then the - of the IGBT is connected to the main ground line. The gate of the IGBT is connected to the output of a gate driver, which is given about 16 volts from 2 2S lipos in series and is controlled by an arduino nano. 
+And there you have it, that's it. (oh also the 'barrel' is a 50cm polycarbonate tube. clear, so easy to work with, and both strong and slightly bendable so it doesn't snap unless you want it to). 
