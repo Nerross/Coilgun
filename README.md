@@ -9,3 +9,5 @@ And there you have it, that's it. (oh also the 'barrel' is a 50cm polycarbonate 
 The "COILGUN - Improved stage" file is for the stages, this holds the components in the stage in place. You also have the "Coil holder" file for, well, holding the wounded wire in place. Then there is the barrel holder ("Barrel stand"), so all of that makes it easier. 
 
 I have also implemented the code for the Arduino I am using. Note that of course, if you are using any different microcontroller other than Arduino, this will have to be adapted. For now I have an IR sensor for helping me determine the optimal time of activation for each stage. I have not done this past the second stage yet. 
+
+The file named "Coilgun-new.zip" is a ready for production PCB design for all the 10 gate drivers, all supplied by the same voltage and ground, so that for each there is a free hole for the input from the arduino and an output for the IGBTs. (dupont cables can do that for you). 
