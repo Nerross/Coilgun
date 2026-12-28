@@ -26,6 +26,7 @@ General components:
 - A small diode so that the stage never gives current back to the main power line and only takes from it. I was using also the RHR30120, and then I realized that was a bit of a waste so I am waiting for the 1N4007 to arrive. They are rated for 1000 volts, and 1 amp way enough for that purpose. Also in the stage file, it is designed to have the RHR30120 to be the one doing that job, so yeah. 
 ~2-5$ for 20-100
 - And a gate driver, specifically the TC4420CPA, although I am sure many others are suited for this purpose. If you are to get different parts, make sure this matches the voltage for your IGBT.
+- Pull-down resistor. These are optional, but I do recommend them. They are to avoid your gate driver giving confusing information to your IGBT, making you stages potentially leak current, and not respond to commands. Pretty much anything works, I had spare 100k ohm resistors lying around, but I think anything above some 10k ohms works, because otherwise you might be letting too much current through and your microcontroller maybe will not be able to give enough current to trigger the gate drivers, and then you got another problem that will take hours to find. (maybe). (wire them between each input and ground of the gate drivers). 
 
 
 And that's it!
