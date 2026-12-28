@@ -11,3 +11,6 @@ The "COILGUN - Improved stage" file is for the stages, this holds the components
 I have also implemented the code for the Arduino I am using. Note that of course, if you are using any different microcontroller other than Arduino, this will have to be adapted. For now I have an IR sensor for helping me determine the optimal time of activation for each stage. I have not done this past the second stage yet. 
 
 The file named "Coilgun-new.zip" is a ready for production PCB design for all the 10 gate drivers, all supplied by the same voltage and ground, so that for each there is a free hole for the input from the arduino and an output for the IGBTs. (dupont cables can do that for you). 
+
+Here is a picture of my current setup:
+<img width="2682" height="1788" alt="Photo on 12-23-26 at 12 16 AM #2" src="https://github.com/user-attachments/assets/483bf60f-7f81-4817-ac60-0b1185e26ebc" />
