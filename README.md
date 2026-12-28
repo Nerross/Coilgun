@@ -5,3 +5,5 @@ Then, between each capacitor's legs, there are these three things: a coil of abo
 The coil is connected to the - of the diode making sure the voltage only goes from the main line to stages, and not the opposite, and the + of the IGBT. Same for the flyback diode, wired in reverse. 
 Then the - of the IGBT is connected to the main ground line. The gate of the IGBT is connected to the output of a gate driver, which is given about 16 volts from 2 2S lipos in series and is controlled by an arduino nano. 
 And there you have it, that's it. (oh also the 'barrel' is a 50cm polycarbonate tube. clear, so easy to work with, and both strong and slightly bendable so it doesn't snap unless you want it to). 
+
+The "COILGUN - Improved stage" file is for the stages, this holds the components in the stage in place. You also have the ----- file for, well, holding the wounded wire in place. Then there is the barrel holder, so all of that makes it easier. 
