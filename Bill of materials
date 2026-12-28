@@ -1,0 +1,25 @@
+Below is two categories; one for the components in each stage, and another for the components that don't stack with the number of stages you add. 
+
+General components:
+- Arduino nano (any microcontroller works) 
+~10-20$
+- Bench power supplu (easier to work with but batteries should work fine also I guess)
+~20-80$
+- Voltage booster (just a generic voltage booster that puts the voltage to around 300 volts)
+~15$
+
+1 per stage:
+- A coil (I recommend buying a big coil of 22AWG enameled copper wire and then making the coils yourself. I believe that comes out to be cheaper. The coils are about 300-350 turns with starting diameter about 12mm)
+~30$ for one pound
+- A capacitor, I have 400V 150uF ones, but if you want bigger ones go for it. 
+~10$ for 5-10 of them
+- A flyback diode (I have the RHR30120, but they may be hard to find as they are discontined/obsolete ones. Find some that won't fail you, at least 300 amps of peak surge current and a bunch more voltage than what you are dealing with, to be safe)
+~10$ for 5
+- An IGBT (I am using the NGTB50N65FL2WG, but I would maybe recommend getting better/higher rated ones if you want to be sure they won't ever fail)
+~15$ for 5-10
+- A small diode so that the stage never gives current back to the main power line and only takes from it. I was using also the RHR30120, and then I realized that was a bit of a waste so I am waiting for the 1N4007 to arrive. They are rated for 1000 volts, and 1 amp way enough for that purpose. Also in the stage file, it is designed to have the RHR30120 to be the one doing that job, so yeah. 
+~2-5$ for 20-100
+
+
+And that's it!
+*** my prices are given by my memory of buying them on aliexpress. If I remembered incorrectly or if you are getting the components elsewhere the prices maybe vary (a lot). 
