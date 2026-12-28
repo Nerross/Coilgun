@@ -22,4 +22,4 @@ General components:
 
 
 And that's it!
-*** my prices are given by my memory of buying them on aliexpress. If I remembered incorrectly or if you are getting the components elsewhere the prices maybe vary (a lot). 
+*** my prices are given by my memory of buying them on aliexpress. If I remembered incorrectly or if you are getting the components elsewhere the prices may vary (a lot). 
